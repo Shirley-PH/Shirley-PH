@@ -25,8 +25,6 @@ I'm a Software Developer with a strong interest in **DevOps Engineering, Cloud I
   
 - 🗣️ **Let's talk about**: Software Development, DevOps, Linux, Networking, and Cybersecurity
 
-- 📫 **How to reach me**: sporroah@gmail.com
-
 <h3>🛠 Tech Stack</h3>
 
 - 💻 &nbsp; Javascript | Python | MySQL | PHP | React | SQL
